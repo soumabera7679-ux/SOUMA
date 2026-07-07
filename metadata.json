@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Wishes for Priyanka",
+  "description": "A beautiful, highly animated, and romantic birthday wishes website for Priyanka, complete with custom themes, interactive slides, and music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
